@@ -69,7 +69,7 @@ jobs:
         if: steps.check-tag.outputs.exists == 'false'
         uses: actions/checkout@v3
         with:
-          repository: stoatchat/javascript-client-sdk
+          repository: stoked/javascript-client-sdk
           path: stoat.js
           token: ${{ secrets.GITHUB_TOKEN }}
 

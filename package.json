@@ -8,7 +8,7 @@
   },
   "types": "lib/index.d.ts",
   "homepage": "https://developers.stoat.chat",
-  "repository": "https://github.com/stoatchat/javascript-client-api",
+  "repository": "https://github.com/stoked/javascript-client-api",
   "author": "Paul Makles <insrt.uk>",
   "license": "MIT",
   "scripts": {
